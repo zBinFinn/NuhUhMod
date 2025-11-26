@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "nuhuhmod",
+  "version": "${version}",
+  "name": "NuhUhMod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "LGPL-3.0",
+  "icon": "assets/nuhuhmod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.zbinfinn.nuhuhmod.NuhUhMod"
+    ]
+  },
+  "mixins": [
+    "nuhuhmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
